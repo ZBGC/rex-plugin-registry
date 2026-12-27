@@ -1,0 +1,31 @@
+{
+  "$schema": "https://bedirhangull.github.io/rex-plugin-registry/plugin.schema.json",
+  "id": "rexkit-usage",
+  "name": "RexKit Usage",
+  "description": "Show how much of your Claude Code and Antigravity limits you have used, and when they reset, in a pane.",
+  "type": "block",
+  "repository": "https://github.com/ZBGC/rexkit-examples",
+  "path": "usage",
+  "author": {
+    "name": "ZBGC",
+    "github": "ZBGC"
+  },
+  "license": "MIT",
+  "tags": [
+    "agents",
+    "usage",
+    "limits",
+    "claude-code",
+    "antigravity"
+  ],
+  "platforms": [
+    "macos",
+    "linux",
+    "windows"
+  ],
+  "minRexVersion": "1.1.0",
+  "install": {
+    "command": "cargo install rexkit-usage && rexkit-usage install",
+    "run": "rex config reload && rex block new dev.rexkit.usage"
+  }
+}
