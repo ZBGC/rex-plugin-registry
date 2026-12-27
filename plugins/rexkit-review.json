@@ -1,0 +1,31 @@
+{
+  "$schema": "https://bedirhangull.github.io/rex-plugin-registry/plugin.schema.json",
+  "id": "rexkit-review",
+  "name": "RexKit Review",
+  "description": "See what a coding agent changed in each turn, comment on lines, send the comments to the agent, and undo a turn.",
+  "type": "block",
+  "repository": "https://github.com/ZBGC/rexkit-examples",
+  "path": "review",
+  "author": {
+    "name": "ZBGC",
+    "github": "ZBGC"
+  },
+  "license": "MIT",
+  "tags": [
+    "agents",
+    "git",
+    "diff",
+    "code-review",
+    "undo"
+  ],
+  "platforms": [
+    "macos",
+    "linux",
+    "windows"
+  ],
+  "minRexVersion": "1.1.0",
+  "install": {
+    "command": "cargo install rexkit-review && rexkit-review install",
+    "run": "rex config reload && rex block new dev.rexkit.review.turns"
+  }
+}
