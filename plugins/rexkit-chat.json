@@ -1,0 +1,30 @@
+{
+  "$schema": "https://bedirhangull.github.io/rex-plugin-registry/plugin.schema.json",
+  "id": "rexkit-chat",
+  "name": "RexKit Chat",
+  "description": "Chat with Claude Code or Antigravity in a pane, with a list of earlier chats and read-only access by default.",
+  "type": "block",
+  "repository": "https://github.com/ZBGC/rexkit-examples",
+  "path": "chat",
+  "author": {
+    "name": "ZBGC",
+    "github": "ZBGC"
+  },
+  "license": "MIT",
+  "tags": [
+    "agents",
+    "chat",
+    "claude-code",
+    "antigravity"
+  ],
+  "platforms": [
+    "macos",
+    "linux",
+    "windows"
+  ],
+  "minRexVersion": "1.1.0",
+  "install": {
+    "command": "cargo install rexkit-chat && rexkit-chat install",
+    "run": "rex config reload && rex block new dev.rexkit.chat.window"
+  }
+}
